@@ -22,3 +22,4 @@ function checkGuess(){
         gameRe="enter a valid input";
         gameResult.textContent=gameRe;
     }
+}
