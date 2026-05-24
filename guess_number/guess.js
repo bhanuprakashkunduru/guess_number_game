@@ -11,10 +11,15 @@ function checkGuess(){
     } else if (userInput > randomNumber) {
         gameRe="no your number is too big";
         gameResult.textContent=gameRe;
-        gameResult.style.backgroundColor="red";
+        gameResult.style.backgroundColor="#fc5203";
     } else if (userInput < randomNumber) {
         gameRe="no your number is too low";
         gameResult.textContent=gameRe;
-        gameResult.style.backgroundColor="red";
+        gameResult.style.backgroundColor="#fc5203";
+    }
+    else
+    {
+        gameRe="enter a valid input";
+        gameResult.textContent=gameRe;
     }
 }
